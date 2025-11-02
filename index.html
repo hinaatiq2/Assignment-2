@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Hina Atiq — Home</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class="light">
+        <header class="site-header">
+            <div class="container header-inner">
+                <div class="brand">
+                    <h1>Hina Atiq</h1>
+                    <p class="tag">Interactive Personal Dashboard</p>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="skills.html" class="nav-link">Skills</a>
+                    <a href="projects.html" class="nav-link">Projects</a>
+                </nav>
+                <div class="controls">
+                    <button id="themeToggle" class="btn small">Dark</button>
+                    <button id="menuBtn" class="btn ghost small">☰</button>
+                </div>
+            </div>
+        </header>
+        <main class="container">
+            <section class="hero card">
+                <div class="hero-left">
+                    <img src="assets/profile.jpg" alt="Hina Atiq" class="avatar">
+                </div>
+                <div class="hero-right">
+                    <h2>Hello, I'm <span class="accent">Hina Atiq</span></h2>
+                    <p class="lead">I build elegant web experiences with HTML, CSS and JavaScript. Welcome to my interactive personal dashboard.</p>
+                    <ul class="meta">
+                        <li><strong>Role:</strong> Frontend Developer</li>
+                        <li><strong>Location:</strong> Karachi, Pakistan</li>
+                    </ul>
+                    <div class="home-cta">
+                        <a href="projects.html" class="btn">See Projects</a>
+                        <a href="skills.html" class="btn ghost">My Skills</a>
+                    </div>
+                </div>
+            </section>
+            <section class="widgets">
+                <div class="card widget">
+                    <h3>Mini Clock</h3>
+                    <div id="miniClock" class="mono">--:--:--</div>
+                    <div class="muted">Visible while you view this page. If you leave the tab a countdown will start.</div>
+                </div>
+                <div class="card widget">
+                    <h3>Contact</h3>
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <input type="text" id="cname" placeholder="Your name" required>
+                        <input type="email" id="cemail" placeholder="Your email" required>
+                        <textarea id="cmsg" rows="4" placeholder="Your message" required></textarea>
+                        <div class="form-foot">
+                            <button type="submit" class="btn">Send</button>
+                            <div id="formMsg" class="muted"></div>
+                        </div>
+                    </form>
+                </div>
+                <div class="card widget">
+                    <h3>Quick Links</h3>
+                    <ul class="quicklinks">
+                        <li class="card-q-link" ><a href="https://github.com/" target="_blank">GitHub</a></li>
+                        <li class="card-q-link" ><a href="#">Resume (pdf)</a></li>
+                        <li class="card-q-link" ><a href="mailto:hina@example.com">Email</a></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>© <strong>Hina Atiq</strong> — Built with ❤️ • <span id="year"></span></p>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

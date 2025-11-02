@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hina Atiq — Projects</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand small">
+                <h1>Hina Atiq</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="skills.html" class="nav-link">Skills</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+            </nav>
+            <div class="controls">
+                <button id="themeToggle3" class="btn small">Dark</button>
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <section class="featured-project card">
+            <h2>⭐ Featured Project (Final Year) — Smart Helpdesk Portal</h2>
+            <h3 class="fp-title">Smart Helpdesk Portal: Ticket Triage & Answer Suggestions</h3>
+            <p class="fp-description">
+                A modern helpdesk portal that automatically detects duplicate tickets, prioritizes incoming
+                requests, and suggests answers using AI—improving support efficiency for universities and
+                organizations.
+            </p>
+            <div class="fp-grid">
+                <div class="fp-box">
+                    <h4>🛠 Technologies Used</h4>
+                    <ul>
+                        <li>React (Frontend)</li>
+                        <li>Node.js + Express (Backend)</li>
+                        <li>PostgreSQL + pgVector (Database & AI embeddings)</li>
+                        <li>Redis + BullMQ (Queue Jobs)</li>
+                        <li>Sentence Transformers (AI Duplicate Detection)</li>
+                    </ul>
+                </div>
+                <div class="fp-box">
+                    <h4>❌ Problem Statement</h4>
+                    <p>
+                        Support desks receive many repetitive questions (password resets, room booking, form links).
+                        Manual triage takes time and results in delayed replies and inconsistent user experience.
+                    </p>
+                </div>
+                <div class="fp-box">
+                    <h4>✅ Unique Proposition</h4>
+                    <ul>
+                        <li>AI detects similar/duplicate tickets before submission</li>
+                        <li>Suggests Knowledge-Base articles & drafts responses (human approved)</li>
+                        <li>Smart priority (P1–P4) based on urgency & sentiment analysis</li>
+                        <li>Improves response time by ≥ 30%</li>
+                    </ul>
+                </div>
+                <div class="fp-box">
+                    <h4>⚔ Competitor Information</h4>
+                    <p>
+                        Existing systems like Freshdesk and Zendesk are expensive and complex for universities.
+                        This solution focuses on **simplicity + AI auto-triage** for small organizations.
+                    </p>
+                </div>
+                <div class="fp-box">
+                    <h4>🔗 Project Links</h4>
+                    <p>
+                        <a href="#" class="btn" target="_blank">Live Demo</a>
+                        <a href="#" class="btn ghost" target="_blank">GitHub Repository</a>
+                    </p>
+                    <p class="muted">(Github is not yet setup for the FYP)</p>
+                </div>
+            </div>
+        </section>
+        <section class="card">
+            <h2>Projects</h2>
+            <p class="lead">Use the filter to narrow by technology. Click "Read More" to expand details.</p>
+            <div class="filter-row">
+                <label>Filter by tech:</label>
+                <select id="techFilter">
+                    <option value="all">All</option>
+                    <option value="react">React</option>
+                    <option value="vanilla">Vanilla JS</option>
+                    <option value="node">Node.js</option>
+                    <option value="figma">Figma</option>
+                    <option value="mongodb">MongoDB</option>
+                </select>
+            </div>
+            <div id="projectsGrid" class="projects-grid">
+                <article class="project-card" data-tech="react node mongodb">
+                    <h3>Smart Edu Platform (Final Year)</h3>
+                    <p class="project-desc short">A Learning Management System with AI-based quiz generation.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> React, Node.js, MongoDB</li>
+                            <li><strong>Problem:</strong> LMS lack personalization.</li>
+                            <li><strong>Unique:</strong> Adaptive learning based on performance.</li>
+                            <li><strong>Link:</strong> <a href="#" target="_blank">Demo / GitHub</a></li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+                <article class="project-card" data-tech="vanilla">
+                    <h3>Portfolio Builder (Vanilla JS)</h3>
+                    <p class="project-desc short">Generate a real portfolio dynamically through a form.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> HTML, CSS, Vanilla JS</li>
+                            <li><strong>Unique:</strong> Zero-build deploy.</li>
+                            <li><strong>Link:</strong> <a href="#" target="_blank">Demo / GitHub</a></li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+                <article class="project-card" data-tech="node mongodb">
+                    <h3>TaskFlow — Productivity App</h3>
+                    <p class="project-desc short">Task & time tracking dashboard with authentication.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> Node.js, MongoDB</li>
+                            <li><strong>Unique:</strong> Organizes tasks using Eisenhower Matrix.</li>
+                            <li><strong>Link:</strong> <a href="#">Demo / GitHub</a></li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+                <article class="project-card" data-tech="react figma">
+                    <h3>Food Order UI (React + Figma Design)</h3>
+                    <p class="project-desc short">Clean UI + cart logic with responsive design.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> React, Figma Design</li>
+                            <li><strong>Unique:</strong> Modern UI system + pixel perfect matching.</li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+                <article class="project-card" data-tech="vanilla">
+                    <h3>Weather App (API)</h3>
+                    <p class="project-desc short">Live weather using OpenWeather API.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> HTML, JS (API)</li>
+                            <li><strong>Unique:</strong> Auto-detect user location.</li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+                <article class="project-card" data-tech="figma">
+                    <h3>Dashboard UI (Figma)</h3>
+                    <p class="project-desc short">Admin dashboard using design grid layout.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> Figma</li>
+                            <li><strong>Unique:</strong> Systematic design components.</li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+                <article class="project-card" data-tech="node react mongodb">
+                    <h3>Chat App (Real-Time)</h3>
+                    <p class="project-desc short">Realtime chatting using sockets.</p>
+                    <div class="project-hidden">
+                        <ul class="pmeta">
+                            <li><strong>Technologies:</strong> React, Node.js, MongoDB</li>
+                            <li><strong>Unique:</strong> Typing indicator + online status.</li>
+                        </ul>
+                    </div>
+                    <button class="read-more-btn">Read More</button>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <strong>Hina Atiq</strong> • Projects</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
